@@ -1,8 +1,13 @@
 # 👨🏻‍💻 Gustavo Azevedo Barrozo
 
-**`Desenvolvedor Python Júnior`**
+**Formado em ADS pela Uniube | Suporte de TI e automação**
 
-Me chamo Gustavo Azevedo Barrozo, tenho 23 anos e moro em Uberlândia/MG. Sou um profissional em início de carreira na área de TI, mas com grande entusiasmo por automação e melhoria de processos. Meu objetivo é conquistar um estágio em TI para aplicar meus conhecimentos em Python e Excel em rotinas administrativas, enquanto aprendo rápido para apoiar o time. Sou apaixonado por tecnologia e estou constantemente buscando evoluir minhas habilidades técnicas e interpessoais.
+Sou formado em Análise e Desenvolvimento de Sistemas pela Universidade de Uberaba (Uniube) e busco oportunidades júnior em suporte de TI e automação. Tenho experiência em atendimento ao cliente, conferência de dados e registro de ocorrências. Nos meus projetos pessoais, uso Python, Git, Docker e n8n para automatizar tarefas e manter aplicações em rede local.
+
+### Projetos em destaque
+
+- **[Cut Editor](https://github.com/GustavoABA/Editor):** mantenho um editor de vídeo web auto-hospedado, baseado no OpenCut, com instalação via Docker e uso em rede local.
+- **[Organizador de Pastas em Python](https://github.com/GustavoABA/OrganizadorAutomaticoPython):** script para automatizar a organização de arquivos.
 
 <p align="left">
     <a href="https://github.com/GustavoABA?tab=repositories&sort=stargazers">
