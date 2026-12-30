@@ -9,6 +9,10 @@ Sou formado em Análise e Desenvolvimento de Sistemas pela Universidade de Ubera
 - **[Cut Editor](https://github.com/GustavoABA/Editor):** mantenho um editor de vídeo web auto-hospedado, baseado no OpenCut, com instalação via Docker e uso em rede local.
 - **[Organizador de Pastas em Python](https://github.com/GustavoABA/OrganizadorAutomaticoPython):** script para automatizar a organização de arquivos.
 
+### Catálogo de ferramentas
+
+[Ver catálogo em PDF](https://github.com/GustavoABA/GustavoABA/blob/main/Catalogo-GitHub.pdf) · Seleção de projetos com imagens, exemplos de uso e links para os repositórios.
+
 <p align="left">
     <a href="https://github.com/GustavoABA?tab=repositories&sort=stargazers">
         <img 
